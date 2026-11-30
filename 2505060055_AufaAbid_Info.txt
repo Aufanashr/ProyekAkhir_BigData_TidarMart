@@ -1,0 +1,4 @@
+NPM	: 2505060055
+SEED	: 60055
+Varian	: 2
+REPO	: https://github.com/Aufanashr/ProyekAkhir_BigData_TidarMart.git
